@@ -1,16 +1,17 @@
 # MVP List
 description here
 
-### 1. Dashboard
+## 1. Dashboard
 * details here
-### 2. Stock Detail
+    - more details
+## 2. Stock Detail
 * details here
-### 3. Watchlist
+## 3. Watchlist
 * details here
-### 4. Stock Search
+## 4. Stock Search
 * details here
 
 # Bonus
 
-### 5. Buy/Sell Stock
+## 5. Buy/Sell Stock
 * details here
