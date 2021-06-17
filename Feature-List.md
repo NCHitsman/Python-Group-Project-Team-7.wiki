@@ -1,9 +1,10 @@
 # MVP List
 description here
 
-## 1. Dashboard
-* Dashboard is presented to user based off of their account.
-    - Dashboard will include user information, specifically the current state of their particular teams.
+## 1. Dashboard + Portfolio
+* The user's Portfolio is presented to user on the Dashboard page when they are logged in.
+   - Dashboard will include the user's information and portfolio.
+   - Users can add and remove Teams from their portfolio via toggling an icon/button on the Team's details.
 ## 2. Stock Detail
 * Stock/Team Details will include:
    - Team Name and Conference
@@ -12,11 +13,16 @@ description here
       - Red and Down Arrow = decrease
       - Green and Up Arrow = increase 
 ## 3. Watchlist
-* details here
+* The user's Watchlist will be accessible via the navigation.
+   - The watchlist will display the Team's details in a similar manner to the user's dashboard.
+   - Users can add and remove Teams from their Watchlist via toggling an icon/button on the Team's details.
 ## 4. Stock Search
-* details here
+* A search form will exist in the navigation.
+   - By entering a Team's name, a conference name, and/or other applicable tags, a user will receive a list of Teams that match the searched tag.
 
 # Bonus
 
 ## 5. Buy/Sell Stock
-* details here
+* Robinhoop will implement it's own monetary/credit system.
+   - With the money/credit available on the site, users can purchase "stock" in a Team.
+   - Users will also be able to sell their stock in a Team in exchange for money/credits.
