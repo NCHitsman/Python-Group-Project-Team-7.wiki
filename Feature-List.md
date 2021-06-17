@@ -1,5 +1,7 @@
-# MVP List
-description here
+# Robinhoop MVP List
+Robinhoop is a clone of the stock management site Robinhood. Robinhoop uses NBA data to assign a monetary value to teams based off of their win-loss record. Users can create an account and begin building and tracking their portfolio.
+***
+
 
 ## 1. Dashboard + Portfolio
 * The user's Portfolio is presented to user on the Dashboard page when they are logged in.
