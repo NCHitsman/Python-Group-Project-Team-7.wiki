@@ -1,5 +1,4 @@
 # Robinhoop User Stories
-***
 
 
 ## Landing page when not logged in
