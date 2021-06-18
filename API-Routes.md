@@ -10,7 +10,7 @@ This is a list of the backend API routes and methods used to update a user's por
 ## Buy
 * DISPLAY: `GET /buy`
 
-## Team Page:
+## Team Details:
 * DISPLAY: `GET /buy/:team_id`
 
 ## Watchlist
