@@ -1,1 +1,0 @@
-![Robinhoop Landing page](https://www.linkedin.com/feed/update/urn:li:activity:6811701277425332224/)
