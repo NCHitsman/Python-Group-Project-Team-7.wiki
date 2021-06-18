@@ -15,7 +15,7 @@ This is a list of the frontend routes used to navigate Robinhoop. Links to these
 ## INTERIOR PAGES:
 * Portfolio page: `/` (when user is logged in)
 * Buy page: `/buy`
-* Team page: `/buy/:team_id`
+* Team Details page: `/buy/:team_id`
 * Watchlist page: `/watchlist`
 * Edit Account page: `/account`
 
