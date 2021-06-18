@@ -7,6 +7,12 @@ This is a list of the backend API routes and methods used to update a user's por
 * BUY: `PUT /user_shares/:team_id`
 * SELL: `DELETE /user_shares/:team_id`
 
+## Buy
+* DISPLAY: `GET /buy`
+
+## Team Page:
+* DISPLAY: `GET /buy/:team_id`
+
 ## Watchlist
 * DISPLAY: `GET /watchlist/:user_id`
 * ADD: `PUT /watchlist/:team_id`
