@@ -35,4 +35,16 @@
    - Each Team should also have one button for me to purchase stock, and another button for me to add the Team to my Watchlist.
    
 ## My Watchlist
-* When I go to my `/watchlist`
+* When I go to my `/watchlist`:
+   - I should see a list of Teams I have added to my Watchlist.
+   - Each Team should have the option for me to either buy stock in the Team, or remove the Team from my Watchlist.
+
+## Edit Account
+* When I go to `/edit-account`:
+   - I should be presented with my account information.
+   - My information should be presented in a form that I can edit.
+   - When I submit the form with my account edits, my account should update and I should be redirected to my portfolio (`/`).
+
+## Logout
+* When I click `/logout`:
+   - When I click to "Logout", I should be logged out of my account and redirected to the Landing page (`/`). I should view the Landing page as a user who is not logged in.
