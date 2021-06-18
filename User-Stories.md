@@ -1,7 +1,7 @@
 # Robinhoop User Stories
 
 
-## Landing page when not logged in
+## Landing page: not logged in
 * When I'm on the `/` page:
    - I should be prompted to login to my account or signup for an account.
    - When I click "Login" I should be taken to `/login`, where I can input my information to log in to my account:
@@ -10,7 +10,7 @@
       - Email, username, and password.
    - After either I login or signup, I should then be redirected to my `portfolio`.
 
-## Landing page when logged in
+## Landing page: logged in
 * When I'm on the `/` page:
    - I should see my portfolio information:
       - My user name
@@ -24,7 +24,7 @@
       - Logout (`/logout`)
 
 ## The Buying page
-* When I go to the `buy` page:
+* When I go to the `/buy` page:
    - I should be presented with a list of Teams that are available to purchase stock in.
    - Each Team should have the information necessary for me to identify the team:
       - Team name
