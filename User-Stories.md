@@ -17,6 +17,8 @@ When I'm on the `/` page:
    - My user name
    - A table listing the Teams I have shares in, and how many shares I own in each Team.
    - I should have an option to sell the stocks I own in my Teams.
+      - I should be able to sell the stock by clicking the "Sell" button.
+      - Upon a successful sell of stock, I want to remain on my portfolio page.
 * I should also see a navigation bar with the options to:
    - Buy stocks in Teams. (`/buy`)
    - Search for a specific Team to buy stocks in. (`/search/#{search-term}`)
@@ -43,6 +45,8 @@ When I go to the `/buy` page:
    - Number of shares available 
    - Price per share
    - Each Team should also have one button for me to purchase stock, and another button for me to add the Team to my Watchlist.
+* When I decided to purchase stock in a Team, I should be able to click the "Buy" button to purchase the stock. 
+   - Upon a successful purchase of stock, I want to remain on the `/buy` page.
    
 ## My Watchlist
 When I go to my `/watchlist`:
