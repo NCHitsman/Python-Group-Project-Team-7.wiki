@@ -1,3 +1,7 @@
+List of backend api routes used to update a user's portfolio, watchlist, and account.
+
+***
+
 ## Portfolio
 * BUY: `PUT /portfolio/:team_id`
 * SELL: `DELETE /portfolio/:team_id`
