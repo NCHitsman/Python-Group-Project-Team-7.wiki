@@ -1,4 +1,4 @@
-List of backend API routes used to update a user's portfolio, watchlist, and account.
+This is a list of the backend API routes and methods used to update a user's portfolio, watchlist, and account, in keeping with CRUD operations.
 
 ***
 
