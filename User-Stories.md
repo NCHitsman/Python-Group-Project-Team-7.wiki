@@ -11,40 +11,40 @@ When I'm on the `/` page:
 * After either I login or signup, I should then be redirected to my `portfolio`.
 
 ## Landing page: logged in
-* When I'm on the `/` page:
-   - I should see my portfolio information:
-      - My user name
-      - A table listing the Teams I have shares in, and how many shares I own in each Team.
-      - I should have an option to sell the stocks I own in my Teams.
-   - I should also see a navigation bar with the options to:
-      - Buy stocks in Teams. (`/buy`)
-      - Search for a specific Team to buy stocks in. (`/search/#{search-term}`)
-      - View my Watchlist. (`/watchlist`)
-      - Edit my account. (`/edit-account`)
-      - Logout (`/logout`)
+When I'm on the `/` page:
+* I should see my portfolio information:
+   - My user name
+   - A table listing the Teams I have shares in, and how many shares I own in each Team.
+   - I should have an option to sell the stocks I own in my Teams.
+* I should also see a navigation bar with the options to:
+   - Buy stocks in Teams. (`/buy`)
+   - Search for a specific Team to buy stocks in. (`/search/#{search-term}`)
+   - View my Watchlist. (`/watchlist`)
+   - Edit my account. (`/edit-account`)
+   - Logout (`/logout`)
 
 ## The Buying page
-* When I go to the `/buy` page:
-   - I should be presented with a list of Teams that are available to purchase stock in.
-   - Each Team should have the information necessary for me to identify the team:
-      - Team name
-      - Team abbreviation
-      - Conference the Team plays in
-      - Number of shares available 
-      - Price per share
+When I go to the `/buy` page:
+* I should be presented with a list of Teams that are available to purchase stock in.
+* Each Team should have the information necessary for me to identify the team:
+   - Team name
+   - Team abbreviation
+   - Conference the Team plays in
+   - Number of shares available 
+   - Price per share
    - Each Team should also have one button for me to purchase stock, and another button for me to add the Team to my Watchlist.
    
 ## My Watchlist
-* When I go to my `/watchlist`:
-   - I should see a list of Teams I have added to my Watchlist.
-   - Each Team should have the option for me to either buy stock in the Team, or remove the Team from my Watchlist.
+When I go to my `/watchlist`:
+* I should see a list of Teams I have added to my Watchlist.
+* Each Team should have the option for me to either buy stock in the Team, or remove the Team from my Watchlist.
 
 ## Edit Account
-* When I go to `/edit-account`:
-   - I should be presented with my account information.
-   - My information should be presented in a form that I can edit.
-   - When I submit the form with my account edits, my account should update and I should be redirected to my portfolio (`/`).
+When I go to `/edit-account`:
+* I should be presented with my account information.
+* My information should be presented in a form that I can edit.
+* When I submit the form with my account edits, my account should update and I should be redirected to my portfolio (`/`).
 
 ## Logout
-* When I click `/logout`:
-   - When I click to "Logout", I should be logged out of my account and redirected to the Landing page (`/`). I should view the Landing page as a user who is not logged in.
+When I click `/logout`:
+* When I click to "Logout", I should be logged out of my account and redirected to the Landing page (`/`). I should view the Landing page as a user who is not logged in.
