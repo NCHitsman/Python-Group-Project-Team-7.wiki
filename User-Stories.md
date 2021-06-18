@@ -43,9 +43,9 @@ When I go to the `/buy` page:
    - Price per share
    - Each Team should also have one button for me to view their details.
 
-## The Team page
+## The Team Details
 When I go to the `/buy/:team_id` page:
-* I should be presented with the same Team information I saw on the `/buy` page.
+* I should be presented with the same Team details/information I saw on the `/buy` page.
 * I should also be give three options:
    - A "BUY" form to purchase stock.
       - This form should allow me to specify the number of stock I wish to purchase in the Team.
