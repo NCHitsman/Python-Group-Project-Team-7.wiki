@@ -6,6 +6,7 @@ When I'm on the `/` page:
 * I should be prompted to login to my account or signup for an account.
 * When I click "Login" I should be taken to `/login`, where I can input my information to log in to my account:
    - Username and password.
+   - Or login as a demo user without credentials.
 * If I click "Sign Up" I should be taken to `/signup` where I can input my information to create an account:
    - Email, username, and password.
 * After either I login or signup, I should then be redirected to my `portfolio`.
