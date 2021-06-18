@@ -41,7 +41,7 @@ When I go to the `/buy` page:
    - Conference the Team plays in
    - Number of shares available 
    - Price per share
-   - Each Team should also have one button for me to view their details.
+   - Each Team should also have a button linking me to their details page.
 
 ## The Team Details
 When I go to the `/buy/:team_id` page:
