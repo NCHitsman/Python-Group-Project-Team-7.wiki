@@ -24,6 +24,15 @@ When I'm on the `/` page:
    - Edit my account. (`/edit-account`)
    - Logout (`/logout`)
 
+## Stock Details
+When I go to the /teams/#{id} page:
+* I should be able to see detailed information about the team.
+   - Team name, abbreviation, and conference name
+   - Current Monetary Value
+   - Indicate change in value
+       - Red down arrow indicates decrease
+       - Green up arrow indicates increase
+
 ## The Buying page
 When I go to the `/buy` page:
 * I should be presented with a list of Teams that are available to purchase stock in.
