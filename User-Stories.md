@@ -4,12 +4,18 @@
 ## Landing page: not logged in
 When I'm on the `/` page:
 * I should be prompted to login to my account or signup for an account.
-* When I click "Login" I should be taken to `/login`, where I can input my information to log in to my account:
-   - Username and password.
-   - Or login as a demo user without credentials.
-* If I click "Sign Up" I should be taken to `/signup` where I can input my information to create an account:
-   - Email, username, and password.
-* After either I login or signup, I should then be redirected to my `portfolio`.
+* When I click "Login" I should be taken to `/login`, where I can input my information to log in to my account.
+   - Required information to login to my account should be:
+      - Username
+      - Password
+      - Or I should have the option to login as a demo user without credentials.
+* If I click "Sign Up" I should be taken to `/join` where I can input my information to create an account.
+   - Required information to create my account should be:
+      - Email
+      - Username
+      - Password
+      - Confirm Password
+* After either I login or create an account, I should then be redirected to my portfolio (`/`).
 
 ## Landing page: logged in
 When I'm on the `/` page:
@@ -26,15 +32,6 @@ When I'm on the `/` page:
    - Edit my account. (`/edit-account`)
    - Logout (`/logout`)
 
-## Stock Details
-When I go to the /teams/#{id} page:
-* I should be able to see detailed information about the team.
-   - Team name, abbreviation, and conference name
-   - Current Monetary Value
-   - Indicate change in value
-       - Red down arrow indicates decrease
-       - Green up arrow indicates increase
-
 ## The Buying page
 When I go to the `/buy` page:
 * I should be presented with a list of Teams that are available to purchase stock in.
@@ -44,9 +41,17 @@ When I go to the `/buy` page:
    - Conference the Team plays in
    - Number of shares available 
    - Price per share
-   - Each Team should also have one button for me to purchase stock, and another button for me to add the Team to my Watchlist.
-* When I decided to purchase stock in a Team, I should be able to click the "Buy" button to purchase the stock. 
-   - Upon a successful purchase of stock, I want to remain on the `/buy` page.
+   - Each Team should also have one button for me to view their details.
+
+## The Team page
+When I go to the `/team/:id` page:
+* I should be presented with the same Team information I saw on the `/buy` page.
+* I should also be give three options:
+   - A "BUY" form to purchase stock.
+      - This form should allow me to specify the number of stock I wish to purchase in the Team.
+   - A "WATCH" button that allows me to add the team to my Watchlist.
+      - When I click this button, I want to remain on the `/team/:id` page.
+   - An "Exit" button that will return me to the `/buy` page.
    
 ## My Watchlist
 When I go to my `/watchlist`:
