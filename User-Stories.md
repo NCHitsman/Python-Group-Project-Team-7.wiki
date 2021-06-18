@@ -44,13 +44,13 @@ When I go to the `/buy` page:
    - Each Team should also have one button for me to view their details.
 
 ## The Team page
-When I go to the `/team/:id` page:
+When I go to the `/buy/:team_id` page:
 * I should be presented with the same Team information I saw on the `/buy` page.
 * I should also be give three options:
    - A "BUY" form to purchase stock.
       - This form should allow me to specify the number of stock I wish to purchase in the Team.
    - A "WATCH" button that allows me to add the team to my Watchlist.
-      - When I click this button, I want to remain on the `/team/:id` page.
+      - When I click this button, I want to remain on the `/buy/:team_id` page.
    - An "Exit" button that will return me to the `/buy` page.
    
 ## My Watchlist
