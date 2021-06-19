@@ -7,13 +7,19 @@ Robinhoop is a clone of the stock management site Robinhood. Robinhoop uses NBA 
 * The user's Portfolio is presented to user on the Dashboard page when they are logged in.
    - Dashboard will include the user's information and portfolio.
    - Users can add and remove Teams from their portfolio via toggling an icon/button on the Team's details.
-## 2. Stock Detail
+## 2. Team Details
 * Stock/Team Details will include:
    - Team Name and Conference
    - Current Monetary Value (CMV)
    - Indicator, color and marker indicating whether or not team has increased or decreased in value.
       - Red and Down Arrow = decrease
-      - Green and Up Arrow = increase 
+      - Green and Up Arrow = increase
+   - There should also be three actions I can perform:
+      - Buy stocks by filling out the form, indicating the number of stocks I want to buy.
+         - When I do this I should remain on the Team details page and not be redirected to `/portfolio`.
+      - Click a button to add the Team to my watchlist.
+         - When I do this I should remain on the Team details page and not be redirected to `/watchlist`.
+      - Click a button to exit the Team details and return to the `/buy` page.
 ## 3. Watchlist
 * The user's Watchlist will be accessible via the navigation.
    - The watchlist will display the Team's details in a similar manner to the user's dashboard.
